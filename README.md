@@ -37,12 +37,13 @@
 
 ## 오픈소스 기여
 
-### Ipyparallel
+### vLLM
+* https://github.com/vllm-project/vllm/pull/29068
 
+### Ipyparallel
 * https://github.com/ipython/ipyparallel/pull/406
 
 ### Qwen3-VL
-
 * https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/commit/b7e6648971e1df2bace07afbce08a5733b620033
 
 
